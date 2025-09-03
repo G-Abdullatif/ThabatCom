@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+
+<head>
+	<title>Thabatcom</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+	<meta name="viewport" content="initial-scale=1.0, user-scalable=no" />
+	<meta name="viewport"
+		content="user-scalable=no, width=device-width, height=device-height, initial-scale=1, maximum-scale=1, minimum-scale=1, minimal-ui" />
+
+	<meta name="theme-color" content="#D5AB32" />
+	<meta name="msapplication-navbutton-color" content="#D5AB32" />
+	<meta name="apple-mobile-web-app-status-bar-style" content="#D5AB32" />
+
+	<!-- Favicons
+		================================================== -->
+	<link rel="shortcut icon" href="../img/favicon.png">
+	<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+	<link rel="apple-touch-icon" sizes="72x72" href="../img/apple-touch-icon-72x72.png">
+	<link rel="apple-touch-icon" sizes="114x114" href="../img/apple-touch-icon-114x114.png">
+
+	<!-- Critical styles
+		================================================== -->
+	<link rel="stylesheet" href="../css/critical.min.css" type="text/css">
+
+	<!-- Load google font
+		================================================== -->
+	<script type="text/javascript">
+		WebFontConfig = {
+			google: { families: ['Nunito+Sans:400,400i,700,700i,800,800i,900,900i', 'Quicksand:300,400,700'] }
+		};
+		(function () {
+			var wf = document.createElement('script');
+			wf.src = ('https' == document.location.protocol ? 'https' : 'http') + '://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js';
+			wf.type = 'text/javascript';
+			wf.async = 'true';
+			var s = document.getElementsByTagName('script')[0];
+			s.parentNode.insertBefore(wf, s);
+		})();
+	</script>
+
+	<!-- Load other scripts
+		================================================== -->
+	<script type="text/javascript">
+		var _html = document.documentElement,
+			isTouch = (('ontouchstart' in _html) || (navigator.msMaxTouchPoints > 0) || (navigator.maxTouchPoints));
+
+		_html.className = _html.className.replace("no-js", "js");
+		_html.classList.add(isTouch ? "touch" : "no-touch");
+	</script>
+	<script type="text/javascript" src="../js/device.min.js"></script>
+
+	<!-- CUSTOM SLIDER STYLES -->
+	<style>
+		.project-slider-container {
+			position: relative;
+			height: 550px;
+			/* You can adjust this height */
+			overflow: hidden;
+			margin-bottom: 2rem;
+		}
+
+		.project-slider-container .slick-slide img {
+			width: 100%;
+			height: 550px;
+			/* Match the container height */
+			object-fit: cover;
+			/* This is the magic part! */
+			border-radius: 8px;
+		}
+
+		/* Arrow Styles */
+		.project-slider-container .slick-arrow {
+			position: absolute;
+			top: 50%;
+			transform: translateY(-50%);
+			z-index: 10;
+			background-color: rgba(0, 0, 0, 0.4);
+			border: none;
+			border-radius: 50%;
+			width: 45px;
+			height: 45px;
+			cursor: pointer;
+			transition: background-color 0.3s ease;
+		}
+
+		.project-slider-container .slick-arrow:hover {
+			background-color: rgba(0, 0, 0, 0.7);
+		}
+
+		.project-slider-container .slick-prev {
+			left: 20px;
+		}
+
+		.project-slider-container .slick-next {
+			right: 20px;
+		}
+
+		/* Arrow Icons (using FontAwesome codes for simplicity) */
+		.project-slider-container .slick-arrow::before {
+			font-family: 'fontello';
+			/* From your theme's icon font */
+			font-size: 20px;
+			color: white;
+			line-height: 1;
+		}
+
+		.project-slider-container .slick-prev::before {
+			content: '\e878';
+			/* Left arrow icon code from fontello */
+		}
+
+		.project-slider-container .slick-next::before {
+			content: '\e879';
+			/* Right arrow icon code from fontello */
+		}
+
+		/* Dots Styles */
+		.project-slider-container .slick-dots {
+			position: absolute;
+			bottom: 20px;
+			left: 50%;
+			transform: translateX(-50%);
+			list-style: none;
+			padding: 0;
+			margin: 0;
+			display: flex;
+			gap: 10px;
+		}
+
+		.project-slider-container .slick-dots li button {
+			font-size: 0;
+			/* Hide text */
+			width: 12px;
+			height: 12px;
+			border-radius: 50%;
+			background-color: rgba(255, 255, 255, 0.5);
+			border: 1px solid rgba(0, 0, 0, 0.2);
+			padding: 0;
+			cursor: pointer;
+			transition: background-color 0.3s ease;
+		}
+
+		.project-slider-container .slick-dots li.slick-active button {
+			background-color: #D5AB32;
+			/* Active color */
+			border-color: #D5AB32;
+		}
+	</style>
+	<!-- END CUSTOM SLIDER STYLES -->
+</head>
+
+<body>
+	<div id="app">
+		<!-- start header -->
+		<header id="top-bar" class="top-bar top-bar--light" data-nav-anchor="false">
+			<div class="top-bar__inner">
+				<div class="container-fluid">
+					<div class="row align-items-center no-gutters">
+
+						<a class="top-bar__logo site-logo" href="../index.html">
+							<img class="img-fluid" src="../img/site_logo/logo.png" width="159" height="45" alt="demo" />
+						</a>
+
+						<a id="top-bar__navigation-toggler" class="top-bar__navigation-toggler"
+							href="javascript:void(0);">
+							<span></span>
+						</a>
+
+						<div class="top-bar__collapse">
+							<nav id="top-bar__navigation" class="top-bar__navigation" role="navigation">
+								<ul>
+									<li>
+										<a class="nav-link" href="../index.html#start-screen">Home</a>
+									</li>
+									<li>
+										<a class="nav-link " href="../contracting.html">Contracting</a>
+									</li>
+									<li>
+										<a class="nav-link " href="../doors.html">Doors</a>
+									</li>
+									<li>
+										<a class="nav-link " href="../about_us.html">About Us</a>
+									</li>
+									<li>
+										<a class="nav-link" href="../get_in_touch.html">Contact Us</a>
+									</li>
+								</ul>
+							</nav>
+
+							<div id="top-bar__action" class="top-bar__action">
+								<div class="d-xl-flex flex-xl-row flex-xl-wrap align-items-xl-center">
+									<div class="top-bar__choose-lang js-choose-lang">
+										<div class="current-lang">
+											<i><img class="circled" width="25" height="25" src="../img/ico/flag/1.png"
+													alt="demo" /></i>
+											<span>En</span>
+										</div>
+
+										<div class="list-wrap">
+											<ul class="list">
+												<li data-short-name="En" data-img="../img/ico/flag/1.png"
+													class="is-active"><span>English</span></li>
+												<li data-short-name="Ar" data-img="../img/ico/flag/4.png">
+													<span>Arabic</span>
+												</li>
+											</ul>
+										</div>
+									</div>
+
+									<div class="top-bar__side-menu-button js-side-menu-open">
+										<span class="line"></span>
+										<span class="line"></span>
+										<span class="line"></span>
+									</div>
+								</div>
+							</div>
+						</div>
+
+					</div>
+				</div>
+			</div>
+		</header>
+		<!-- end header -->
+		<!-- start side menu -->
+		<div id="side-menu" class="side-menu  d-none">
+			<span class="side-menu__button-close  js-side-menu-close"></span>
+
+			<div class="side-menu__inner">
+				<div>
+					<img class="img-fluid lazy" src="../img/blank.gif" data-src="../img/site_logo/logo.png" width="159"
+						height="45" alt="demo" />
+				</div>
+
+				<address class="side-menu__address">
+					Riyadh Al-Ulya, Al-Takhassusi Street
+					<a href="mailto:info@thabatcom.com">info@thabatcom.com</a> <br>
+					<a href="#">+966 54 599 6631</a>
+
+					<div class="s-btns s-btns--md s-btns--colored s-btns--rounded">
+						<ul class="d-flex flex-row flex-wrap align-items-center">
+							<li><a target="_blank" class="f" href="#"><i class="fontello-facebook"></i></a></li>
+							<li><a target="_blank" class="t"
+									href="https://www.tiktok.com/@thabatcom?_t=8r7PTDg64MK&_r=1"><img width="30"
+										style="filter: invert(1);" src="../img/tiktok_3621471.png" alt=""></a></li>
+							<li><a target="_blank" class="y"
+									href="https://www.snapchat.com/add/thabatcom?invite_id=Rgn5zvsl&share_id=iTNkB541RDiNpBYUZ7_-bg&sid=eeda670c6ecb4bae8968a39154772e7d"><img
+										width="20" style="filter: invert(1);" src="../img/snapchat_1051322.png"
+										alt=""></a>
+							</li>
+							<li><a target="_blank" class="i"
+									href="https://www.instagram.com/thabatcom/?igsh=MW5lYnZ2NjA5cWQ3aQ%3D%3D"><i
+										class="fontello-instagram"></i></a></li>
+						</ul>
+					</div>
+				</address>
+			</div>
+		</div>
+		<!-- end side menu -->
+
+		<!-- start hero -->
+		<div id="hero" class="hero jarallax" data-speed="0.7" data-img-position="50% 90%"
+			style="background-image: url(../img/hero_img/1.jpg);">
+			<div class="container">
+				<h1 class="hero__title"><span>NEOM City Data Center</span></h1>
+			</div>
+		</div>
+		<!-- end hero -->
+
+		<!-- start main -->
+		<main role="main">
+			<!-- Common styles
+				================================================== -->
+			<link rel="stylesheet" href="../css/style.min.css" type="text/css">
+
+			<!-- Load lazyLoad scripts
+				================================================== -->
+			<script>
+				(function (w, d) {
+					var m = d.getElementsByTagName('main')[0],
+						s = d.createElement("script"),
+						v = !("IntersectionObserver" in w) ? "8.17.0" : "11.0.6",
+						o = {
+							elements_selector: ".lazy",
+							threshold: 500,
+							callback_enter: function (element) {
+
+							},
+							callback_load: function (element) {
+
+							},
+							callback_set: function (element) {
+
+								oTimeout = setTimeout(function () {
+									clearTimeout(oTimeout);
+
+									// AOS.refresh(); // Commented out to prevent "AOS is not defined" error
+								}, 1000);
+							},
+							callback_error: function (element) {
+								element.src = "https://placeholdit.imgix.net/~text?txtsize=21&txt=Image%20not%20load&w=200&h=200";
+							}
+						};
+					s.type = 'text/javascript';
+					s.async = false;
+					s.src = "https://cdn.jsdelivr.net/npm/vanilla-lazyload@" + v + "/dist/lazyload.min.js";
+					m.appendChild(s);
+					w.lazyLoadOptions = o;
+				}(window, document));
+			</script>
+
+			<!-- start section -->
+			<section class="section">
+				<div class="container">
+					<div class="row">
+						<div class="col-12">
+							<div class="content-container">
+								<!-- start posts -->
+								<div class="posts">
+									<div class="__item">
+
+										<!-- SLIDER START -->
+										<div class="project-slider-container">
+											<div class="js-slick" data-slick='{
+												"fade": true,
+												"autoplay": true,
+												"arrows": true,
+												"dots": true,
+												"speed": 1200
+											}'>
+												<div>
+													<img src="../img/posts_img/datacenter01.jpeg"
+														alt="NEOM Data Center 1">
+												</div>
+												<div>
+													<img src="../img/posts_img/datacenter02.jpeg"
+														alt="NEOM Data Center 2">
+												</div>
+												<div>
+													<img src="../img/posts_img/datacenter03.jpeg"
+														alt="NEOM Data Center 3">
+												</div>
+												<div>
+													<img src="../img/posts_img/datacenter04.jpeg"
+														alt="NEOM Data Center 4">
+												</div>
+											</div>
+										</div>
+										<!-- SLIDER END -->
+
+										<div class="mt-6 mt-lg-10 mb-lg-4">
+											<div class="row align-items-sm-center justify-content-sm-between">
+												<div class="col-12 col-sm-auto mb-4">
+													<div class="post-author">
+														<div class="d-table">
+															<div class="d-table-cell align-middle">
+																<div class="post-author__img">
+																	<img class="lazy" width="70" height="70"
+																		style="object-fit: contain;padding: 8px;"
+																		src="../img/blank.gif"
+																		data-src="../img/site_logo/logo-symbol.png"
+																		alt="demo" />
+																</div>
+															</div>
+
+															<div class="d-table-cell align-middle">
+																<span class="post-author__name">Thabatcom</span>
+															</div>
+														</div>
+													</div>
+												</div>
+
+												<div class="col-12 col-sm-auto mb-4">
+													<time> 28 July 2025</time>
+												</div>
+											</div>
+										</div>
+
+										<h3>
+											NEOM City Data Center Project
+										</h3>
+
+										<p>
+											Thabatcom is proud to showcase our involvement in the NEOM City Data Center
+											Project, a landmark initiative in the heart of Saudi Arabia's futuristic
+											city. This project involved the complete electrical and mechanical works for
+											the data center, a critical piece of infrastructure for the burgeoning
+											digital economy of NEOM.
+										</p>
+
+										<p>
+											Our team of experts handled everything from power distribution and cooling
+											systems to fire suppression and security installations. We worked closely
+											with NEOM's engineers and architects to ensure the data center meets the
+											highest standards of reliability, efficiency, and security.
+										</p>
+
+										<p>
+											<strong><em>The NEOM City Data Center Project is a testament to Thabatcom's
+													commitment to delivering excellence in complex and challenging
+													environments. We are honored to have played a role in this visionary
+													project and look forward to contributing to the future of
+													NEOM.</em></strong>
+										</p>
+									</div>
+								</div>
+								<!-- end posts -->
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<!-- end section -->
+		</main>
+		<!-- end main -->
+		<!-- start footer -->
+		<footer class="footer footer--s1 footer--color-light">
+			<div class="footer__line footer__line--first">
+				<div class="container">
+					<div class="row">
+						<div class="col-12 col-md-4 col-lg-4 col-xl-3">
+							<div class="footer__item">
+								<a class="footer__logo site-logo" href="../index.html">
+									<img class="img-fluid " src="../img/site_logo/logo.png"
+										data-src="../img/site_logo/logo.png" width="159" height="45" alt="demo" />
+
+								</a>
+							</div>
+
+							<div class="footer__item">
+								<span class="__copy">Copyrights 2024 © <a class="__dev"
+										href="../index.html#start-screen" target="_blank">Thabatcom</a></span>
+							</div>
+						</div>
+
+						<div class="col-12 col-md-5 col-lg-3 offset-xl-1">
+							<div class="footer__item">
+								<address class="footer__address footer__address--s1">
+									Riyadh Al-Ulya, Al-Takhassusi Street <br>
+									<a href="mailto:info@thabatcom.com">info@thabatcom.com</a> <br>
+									<a href="#">+966 54 599 6631</a>
+								</address>
+							</div>
+						</div>
+
+						<div class="col-12 col-md-3 col-lg-2">
+							<div class="footer__item">
+								<nav id="footer__navigation" class="footer__navigation">
+									<ul>
+										<li><a href="../index.html#start-screen">Home</a></li>
+										<li><a href="../about_us.html">About Us</a></li>
+										<li><a href="../get_in_touch.html">Contact Us</a></li>
+									</ul>
+								</nav>
+							</div>
+						</div>
+
+						<div class="col-12 col-lg-3">
+							<div class="footer__item">
+								<!-- start social buttons -->
+								<div class="s-btns s-btns--md s-btns--colored s-btns--rounded">
+									<ul class="d-flex flex-row flex-wrap align-items-center">
+										<li><a target="_blank" class="f" href="#"><i class="fontello-facebook"></i></a>
+										</li>
+										<li><a target="_blank" class="t"
+												href="https://www.tiktok.com/@thabatcom?_t=8r7PTDg64MK&_r=1"><img
+													width="30" style="filter: invert(1);"
+													src="../img/tiktok_3621471.png" alt=""></a></li>
+										<li><a target="_blank" class="y"
+												href="https://www.snapchat.com/add/thabatcom?invite_id=Rgn5zvsl&share_id=iTNkB541RDiNpBYUZ7_-bg&sid=eeda670c6ecb4bae8968a39154772e7d"><img
+													width="20" style="filter: invert(1);"
+													src="../img/snapchat_1051322.png" alt=""></a></li>
+										<li><a target="_blank" class="i"
+												href="https://www.instagram.com/thabatcom/?igsh=MW5lYnZ2NjA5cWQ3aQ%3D%3D"><i
+													class="fontello-instagram"></i></a></li>
+									</ul>
+								</div>
+								<!-- end social buttons -->
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="footer__waves-container">
+				<svg class="footer__wave js-wave"
+					data-wave='{"height": 40, "bones": 6, "amplitude": 70, "color": "rgba(78, 111, 136, 0.14)", "speed": 0.3}'
+					width="100%" height="100%" version="1.1" xmlns="http://www.w3.org/2000/svg">
+					<defs></defs>
+					<path d="" />
+				</svg>
+
+				<svg class="footer__wave js-wave"
+					data-wave='{"height": 60, "bones": 5, "amplitude": 90, "color": "rgba(243, 248, 249, 0.02)", "speed": 0.35}'
+					width="100%" height="100%" version="1.1" xmlns="http://www.w3.org/2000/svg">
+					<defs></defs>
+					<path d="" />
+				</svg>
+			</div>
+		</footer>
+		<!-- end footer -->
+	</div>
+
+	<div id="btn-to-top-wrap">
+		<a id="btn-to-top" class="circled" href="javascript:void(0);" data-visible-offset="800"></a>
+	</div>
+
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js"></script>
+	<script>window.jQuery || document.write('<script src="../js/jquery-2.2.4.min.js"><\/script>')</script>
+
+	<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"
+		integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM"
+		crossorigin="anonymous"></script>
+
+	<script type="text/javascript" src="../js/main.min.js"></script>
+
+</body>
+
+</html>
